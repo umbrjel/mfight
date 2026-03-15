@@ -29,7 +29,7 @@ class SelectionView(arcade.View):
     def _on_char_selected(self, event, fighter: Fighter):
         from views.play_view import PlayView
 
-        self.window.show_view(PlayView())
+        self.window.show_view(PlayView(fighter))
         print(f"LOG: O Lutador {fighter.name} foi escolhido. ")
 
     def _build_ui(self):

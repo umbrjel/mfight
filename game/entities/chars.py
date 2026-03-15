@@ -2,7 +2,7 @@ class Fighter:
     def __init__(self, name: str = "char", avatar: str = "c01av.jpeg") -> None:
         self.name = name
         self.avatar = avatar
-        self.hp = 100
+        self.hp = 500
 
 
 class Roster:
